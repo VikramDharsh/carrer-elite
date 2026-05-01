@@ -2,22 +2,22 @@ import React from 'react';
 import Chatbot from './Chatbot';
 
 const courses = [
-  { id: 1, title: 'Java Full Stack with Spring Boot', icon: '☕', desc: 'Master enterprise application development with Java and Spring Boot.' },
-  { id: 2, title: 'Java with Gen AI', icon: '🤖', desc: 'Integrate the power of Generative AI into robust Java applications.', badge: 'HOT' },
-  { id: 3, title: 'Python Full Stack / Gen AI', icon: '🐍', desc: 'Build modern full-stack web apps and AI solutions using Python.' },
-  { id: 4, title: '.NET Full Stack / Gen AI', icon: '⚡', desc: 'Develop scalable applications with C# and the .NET ecosystem infused with AI.' },
-  { id: 5, title: 'Cyber Security', icon: '🛡️', desc: 'Learn ethical hacking, penetration testing, and secure modern systems.', badge: 'POPULAR' },
-  { id: 6, title: 'React JS', icon: '⚛️', desc: 'Build dynamic, high-performance user interfaces with React.' },
-  { id: 7, title: 'Web Development', icon: '🌐', desc: 'Comprehensive bootcamp covering HTML, CSS, JavaScript, and modern frameworks.' },
-  { id: 8, title: 'Data Science', icon: '📊', desc: 'Analyze complex data, build machine learning models, and derive insights.' },
-  { id: 9, title: 'Cloud Computing & DevOps', icon: '☁️', desc: 'Master AWS, Azure, Docker, and Kubernetes for modern cloud infrastructure.' },
-  { id: 10, title: 'Artificial Intelligence & ML', icon: '🧠', desc: 'Dive deep into algorithms, neural networks, and deep learning models.', badge: 'TRENDING' },
-  { id: 11, title: 'UI/UX Design', icon: '🎨', desc: 'Design intuitive and beautiful user experiences using Figma and modern design principles.' },
-  { id: 12, title: 'Mobile App Development', icon: '📱', desc: 'Build cross-platform mobile applications using Flutter and React Native.' },
-  { id: 13, title: 'Blockchain Development', icon: '🔗', desc: 'Learn smart contracts, Web3, and decentralized application (dApp) development.' },
-  { id: 14, title: 'Data Analytics & Power BI', icon: '📈', desc: 'Transform raw data into interactive dashboards and actionable business insights.' },
-  { id: 15, title: 'Software Testing Automation', icon: '✅', desc: 'Ensure software quality with Selenium, Cypress, and continuous testing.' },
-  { id: 16, title: 'AWS Data Science', icon: '☁️📊', desc: 'Build, train, and deploy machine learning models at scale using AWS SageMaker and cloud tools.', badge: 'NEW' },
+  { id: 1, title: 'Java Full Stack with Spring Boot', image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80', desc: 'Master enterprise application development with Java and Spring Boot.' },
+  { id: 2, title: 'Java with Gen AI', image: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=600&q=80', desc: 'Integrate the power of Generative AI into robust Java applications.', badge: 'HOT' },
+  { id: 3, title: 'Python Full Stack / Gen AI', image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=80', desc: 'Build modern full-stack web apps and AI solutions using Python.' },
+  { id: 4, title: '.NET Full Stack / Gen AI', image: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80', desc: 'Develop scalable applications with C# and the .NET ecosystem infused with AI.' },
+  { id: 5, title: 'Cyber Security', image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=600&q=80', desc: 'Learn ethical hacking, penetration testing, and secure modern systems.', badge: 'POPULAR' },
+  { id: 6, title: 'React JS', image: 'https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=600&q=80', desc: 'Build dynamic, high-performance user interfaces with React.' },
+  { id: 7, title: 'Web Development', image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80', desc: 'Comprehensive bootcamp covering HTML, CSS, JavaScript, and modern frameworks.' },
+  { id: 8, title: 'Data Science', image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80', desc: 'Analyze complex data, build machine learning models, and derive insights.' },
+  { id: 9, title: 'Cloud Computing & DevOps', image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80', desc: 'Master AWS, Azure, Docker, and Kubernetes for modern cloud infrastructure.' },
+  { id: 10, title: 'Artificial Intelligence & ML', image: 'https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=600&q=80', desc: 'Dive deep into algorithms, neural networks, and deep learning models.', badge: 'TRENDING' },
+  { id: 11, title: 'UI/UX Design', image: 'https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=600&q=80', desc: 'Design intuitive and beautiful user experiences using Figma and modern design principles.' },
+  { id: 12, title: 'Mobile App Development', image: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=80', desc: 'Build cross-platform mobile applications using Flutter and React Native.' },
+  { id: 13, title: 'Blockchain Development', image: 'https://images.unsplash.com/photo-1621416894569-0f39ed31d247?auto=format&fit=crop&w=600&q=80', desc: 'Learn smart contracts, Web3, and decentralized application (dApp) development.' },
+  { id: 14, title: 'Data Analytics & Power BI', image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80', desc: 'Transform raw data into interactive dashboards and actionable business insights.' },
+  { id: 15, title: 'Software Testing Automation', image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80', desc: 'Ensure software quality with Selenium, Cypress, and continuous testing.' },
+  { id: 16, title: 'AWS Data Science', image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=600&q=80', desc: 'Build, train, and deploy machine learning models at scale using AWS SageMaker and cloud tools.', badge: 'NEW' },
 ];
 
 const features = [
@@ -112,12 +112,12 @@ function App() {
               {courses.map(course => (
                 <div key={course.id} className="glass-panel course-card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
                   {course.badge && <div className="course-badge">{course.badge}</div>}
-                  <div>
-                    <div className="course-icon">{course.icon}</div>
+                  <img src={course.image} alt={course.title} className="course-image" />
+                  <div className="course-content" style={{ padding: '24px', flexGrow: 1 }}>
                     <h3 className="course-title">{course.title}</h3>
                     <p className="course-desc">{course.desc}</p>
                   </div>
-                  <div className="course-highlights">
+                  <div className="course-highlights" style={{ padding: '0 24px 24px' }}>
                     <span className="course-tag">✓ 1-to-1 Classes</span>
                     <span className="course-tag">✓ Live Recordings</span>
                     <span className="course-tag">✓ Doubt Sessions</span>
