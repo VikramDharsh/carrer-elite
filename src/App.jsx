@@ -110,7 +110,7 @@ function App() {
             <h2 className="section-title text-center">Our Premium Courses</h2>
             <div className="grid courses-grid">
               {courses.map(course => (
-                <div key={course.id} className="glass-panel course-card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+                <div key={course.id} className="course-card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
                   {course.badge && <div className="course-badge">{course.badge}</div>}
                   <div>
                     <img src={course.image} alt={course.title} className="course-icon-img" />
