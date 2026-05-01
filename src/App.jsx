@@ -58,7 +58,7 @@ function App() {
             <div className="hero-content">
               <div className="badge">🚀 Your Career Accelerator</div>
               <h1 className="hero-title">
-                Transform Your Career with <br/>
+                <span style={{ WebkitTextStroke: '2px darkred' }}>Transform Your Career with</span> <br/>
                 <span className="text-gradient">Industry-Leading Tech Programs</span>
               </h1>
               <p className="hero-subtitle">

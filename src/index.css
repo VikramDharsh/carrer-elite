@@ -1,15 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
 
 :root {
-  --primary-color: #d4a017; /* Golden Yellow from Logo */
+  --primary-color: #ef4444; /* Red */
   --secondary-color: #0a2342; /* Navy Blue from Logo */
   --bg-color: #070e17; /* Very Dark Navy for contrast */
   --bg-color-light: #101c2c;
   --text-main: #ffffff;
   --text-muted: #9ca3af;
   --glass-bg: rgba(10, 35, 66, 0.6);
-  --glass-border: rgba(212, 160, 23, 0.15); /* Subtle gold border */
-  --accent-gradient: linear-gradient(135deg, #fcd34d, #d4a017);
+  --glass-border: rgba(239, 68, 68, 0.15); /* Subtle red border */
+  --accent-gradient: linear-gradient(135deg, #f87171, #ef4444);
 }
 
 * {
@@ -25,7 +25,7 @@ body {
   line-height: 1.6;
   overflow-x: hidden;
   background-image: 
-    radial-gradient(circle at 15% 50%, rgba(212, 160, 23, 0.08), transparent 25%),
+    radial-gradient(circle at 15% 50%, rgba(239, 68, 68, 0.08), transparent 25%),
     radial-gradient(circle at 85% 30%, rgba(10, 35, 66, 0.3), transparent 25%);
   background-attachment: fixed;
 }
@@ -246,7 +246,7 @@ h1, h2, h3, h4 { font-weight: 700; line-height: 1.2; }
   top: 15px;
   right: -30px;
   background: var(--accent-gradient);
-  color: #000;
+  color: #fff;
   font-size: 0.75rem;
   font-weight: 800;
   padding: 5px 30px;
@@ -258,12 +258,12 @@ h1, h2, h3, h4 { font-weight: 700; line-height: 1.2; }
   display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px;
 }
 .course-tag {
-  background: rgba(212, 160, 23, 0.1);
-  color: #b4850d;
+  background: rgba(239, 68, 68, 0.1);
+  color: #b91c1c;
   font-size: 0.75rem;
   padding: 4px 10px;
   border-radius: 12px;
-  border: 1px solid rgba(212, 160, 23, 0.3);
+  border: 1px solid rgba(239, 68, 68, 0.3);
   font-weight: 700;
 }
 
@@ -271,7 +271,7 @@ h1, h2, h3, h4 { font-weight: 700; line-height: 1.2; }
 .testimonials-section { padding: 80px 0; }
 .testimonials-grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
 .testimonial-card { padding: 30px; display: flex; flex-direction: column; gap: 15px; }
-.stars { color: #fcd34d; font-size: 1.2rem; }
+.stars { color: #ef4444; font-size: 1.2rem; }
 .review-text { font-style: italic; color: var(--text-main); line-height: 1.8; flex-grow: 1; }
 .student-info h4 { margin: 0; color: var(--primary-color); }
 
